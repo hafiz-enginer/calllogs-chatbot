@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.chat-container {
+  background: #020617;
+  width: 100%;
+  max-width: 420px;
+  height: 80vh;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+}
+
+.chat-header {
+  padding: 14px 16px;
+  border-bottom: 1px solid #1f2937;
+  background: radial-gradient(circle at top left, #1d4ed8, #020617);
+}
+
+.chat-header h2 {
+  margin-bottom: 4px;
+  font-size: 18px;
+}
+
+chat-header p {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.chat-window {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 10px;
+  max-width: 85%;
+  padding: 8px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.message.user {
+  margin-left: auto;
+  background: #1d4ed8;
+  color: #e5e7eb;
+  border-bottom-right-radius: 4px;
+}
+
+.message.bot {
+  margin-right: auto;
+  background: #111827;
+  color: #e5e7eb;
+  border-bottom-left-radius: 4px;
+}
+
+.message.system {
+  margin: 6px auto;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 11px;
+  text-align: center;
+}
+
+.chat-input-bar {
+  padding: 8px;
+  border-top: 1px solid #1f2937;
+  display: flex;
+  gap: 6px;
+  background: #020617;
+}
+
+#chat-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 13px;
+}
+
+#chat-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+#send-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#send-btn:hover {
+  background: #2563eb;
+}

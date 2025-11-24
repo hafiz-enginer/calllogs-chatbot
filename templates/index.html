@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Call Logs ChatBot 🤝</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <h2>💬 Call Logs ChatBot</h2>
+      <p>I'm here to help you with products, meetings, and more.</p>
+    </header>
+
+    <main id="chat-window" class="chat-window">
+      <!-- Messages will be appended here by app.js -->
+    </main>
+
+    <div class="chat-input-bar">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Type your message..."
+        autocomplete="off"
+      />
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
